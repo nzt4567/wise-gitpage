@@ -1,10 +1,10 @@
 {
   "client_id": "https://nzt4567.github.io/wise-gitpage/wise-native.json",
-  "client_name": "tk-claude-wise-mcp",
-  "client_uri": "https://nzt4567.github.io/wise-gitpage/",
-  "application_type": "native",
-  "redirect_uris": ["http://127.0.0.1:8197/oauth/callback", "http://127.0.0.1/oauth/callback", "http://localhost/oauth/callback"],
+  "client_name": "Claude Code",
+  "client_uri": "https://claude.ai",
+  "redirect_uris": ["http://localhost/callback", "http://127.0.0.1/callback"],
   "grant_types": ["authorization_code", "refresh_token"],
   "response_types": ["code"],
+  "application_type": "native",
   "token_endpoint_auth_method": "none"
 }
